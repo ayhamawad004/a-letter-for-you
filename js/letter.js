@@ -13,5 +13,5 @@ export const LETTER = {
   ],
 
   // Shown over the rose once it has bloomed.
-  ending: "let's play Roblox together (;",
+  ending: "love you SM sweeti <3",
 };
